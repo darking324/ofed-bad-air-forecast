@@ -1,0 +1,30 @@
+{
+  "Delhi": {
+    "n": 300,
+    "n_train": 240,
+    "n_test": 60,
+    "test_from": "2026-10-01",
+    "test_to": "2026-11-29",
+    "mean_pm25": 89.1,
+    "base_mae": 29.0,
+    "ridge_mae": 22.83,
+    "rf_mae": 27.12,
+    "ridge_gain": 21.3,
+    "rf_gain": 6.5,
+    "days_over_100": 22
+  },
+  "Chennai": {
+    "n": 300,
+    "n_train": 240,
+    "n_test": 60,
+    "test_from": "2026-10-01",
+    "test_to": "2026-11-29",
+    "mean_pm25": 23.9,
+    "base_mae": 13.29,
+    "ridge_mae": 13.69,
+    "rf_mae": 14.77,
+    "ridge_gain": -3.0,
+    "rf_gain": -11.1,
+    "days_over_100": 0
+  }
+}
